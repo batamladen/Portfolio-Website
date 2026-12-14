@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Name | BataMladen</title>
+  <!-- This template lives in projects/, one level below style.css -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../batamladen circle.ico">
+</head>
+<body class="portfolio-page project-detail-page">
+  <header>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="logo">
+      <a href="../index.html" class="logo"><img src="../BM blue.webp" alt="BataMladen Logo"></a>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About Me</a>
+      <a href="../portfolio.html" class="active">Portfolio</a>
+      <a href="https://digitalgarden.batamladen.com">Digital Garden</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="project-detail">
+    <a class="project-back" href="../portfolio.html">&larr; All projects</a>
+
+    <div class="project-hero">
+      <!-- Replace image filename and alt text. Images in the site root need ../ -->
+      <img class="project-hero-image" src="../BM-purple.webp" alt="Project logo">
+      <div class="project-hero-info">
+        <div class="project-title-row">
+          <h1>Project Name</h1>
+          <a class="project-visit-link" href="https://example.com" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
+        </div>
+        <p class="project-details-meta"><span>Year started</span><span>Active / Archived / Offline</span></p>
+        <p class="project-tags">#tag1 &nbsp; #tag2</p>
+      </div>
+    </div>
+
+    <article class="project-story">
+      <p>Write a short introduction explaining what this project does and why you made it.</p>
+
+      <h2>The idea</h2>
+      <p>Tell the story behind the project here.</p>
+
+      <h2>How I built it</h2>
+      <p>Describe the tools, technologies, challenges, and process.</p>
+
+      <!-- Optional screenshot. Change the filename, or delete the figure. -->
+      <figure>
+        <img src="../project-screenshot.webp" alt="Screenshot of the project">
+        <figcaption>Describe what this screenshot shows.</figcaption>
+      </figure>
+
+      <h2>What I learned</h2>
+      <p>Add your lessons learned or future plans.</p>
+
+      <!-- Replace URLs or remove links you don't need. -->
+      <div class="project-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </article>
+    <a class="project-back project-bottom-back" href="../portfolio.html">&larr; Back to projects</a>
+  </main>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('scrolled', window.scrollY > 50);
+    });
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('nav');
+      function closeMenu() {
+        nav.classList.remove('active');
+        toggle.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('active');
+        toggle.classList.toggle('active', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      });
+      document.querySelectorAll('nav a').forEach(link => link.addEventListener('click', closeMenu));
+    });
+  </script>
+  <script src="../songs.js"></script>
+</body>
+</html>
