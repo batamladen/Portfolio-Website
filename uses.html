@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uses | BataMladen</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="batamladen circle.ico">
+</head>
+<body class="about-page">
+<header>
+  <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="logo">
+    <a href="index.html" class="logo"><img src="BM orange.webp" alt="BataMladen Logo"></a>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About Me</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="https://digitalgarden.batamladen.com">Digital Garden</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<section class="aboutme">
+  <div class="aboutme-content">
+    <h1>/uses</h1>
+    <p>A list of the hardware and software I use. I'll update it as things change.</p>
+
+    <h2>Hardware</h2>
+    <ul>
+      <li>Gaming laptop</li>
+      <li>External monitor</li>
+    </ul>
+
+    <h2>Software</h2>
+    <ul>
+      <li>Laptop running Linux</li>
+    </ul>
+
+    <h2>Peripherals</h2>
+    <ul>
+      <li>Camera</li>
+    </ul>
+
+    <p>Coming soon.</p>
+  </div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const menuToggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('nav');
+  menuToggle.addEventListener('click', () => {
+    const isActive = nav.classList.contains('active');
+    nav.classList.toggle('active', !isActive);
+    menuToggle.classList.toggle('active', !isActive);
+    menuToggle.setAttribute('aria-expanded', String(!isActive));
+    document.body.style.overflow = isActive ? '' : 'hidden';
+  });
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('active');
+      menuToggle.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+});
+</script>
+<script src="songs.js"></script>
+</body>
+</html>
