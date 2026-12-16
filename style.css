@@ -342,7 +342,42 @@ span{
 
 
 
+/* USES PAGE - LIST STYLING */
 
+/* Main bullet points */
+.aboutme-content > ul {
+    padding-left: 2.5rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.aboutme-content > ul > li {
+    font-size: 1.8rem;
+    line-height: 1.8;
+}
+
+/* Sub-bullet lists */
+.aboutme-content > ul > li > ul {
+    padding-left: 3rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Sub-bullet text */
+.aboutme-content > ul > li > ul > li {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: #aaa;
+}
+
+/* Descriptions below bullet points */
+.aboutme-content > ul > li > p {
+    font-size: 1.5rem;
+    color: #aaa;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
 
 
 
